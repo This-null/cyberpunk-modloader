@@ -2,7 +2,7 @@
 
 [English](README.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md) | [Español](README.es.md) | [Português (BR)](README.pt-BR.md) | [Français](README.fr.md) | [Polski](README.pl.md) | [Deutsch](README.de.md)
 
-Um gerenciador de mods não oficial, feito pela comunidade, para Cyberpunk 2077 no Windows. Versão 0.1.6 beta.
+Um gerenciador de mods não oficial, feito pela comunidade, para Cyberpunk 2077 no Windows. Versão 0.1.7 beta.
 
 Ele não é feito por nem tem ligação com a CD PROJEKT RED, a Nexus Mods ou a equipe do NightCoop.
 
@@ -31,6 +31,7 @@ Ele não é feito por nem tem ligação com a CD PROJEKT RED, a Nexus Mods ou a 
 - O launcher agora se chama Mod Loader, e escolher um mod de outro grupo limpa a seleção anterior.
 - Arquivos separados de uma página da Nexus ficam separados, mods podem ser renomeados e há um botão Mostrar na pasta.
 - Mods com um arquivo de programa (.exe) são instalados após sua aprovação, a página de Downloads está de cara nova e os avisos de atualização estão mais precisos.
+- Os temas Night City, Crimson, Arctic, Rose e Matrix agora são salvos, e a tradução automática envia os pedidos mais devagar para ser bloqueada menos vezes. Compartilhar por link também tenta de novo se o túnel não abrir. Mods com nomes de arquivo incomuns agora baixam, e os requisitos de cada arquivo aparecem.
 
 ## Instalação
 
