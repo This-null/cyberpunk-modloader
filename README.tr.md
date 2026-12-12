@@ -2,7 +2,7 @@
 
 [English](README.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md) | [Español](README.es.md) | [Português (BR)](README.pt-BR.md) | [Français](README.fr.md) | [Polski](README.pl.md) | [Deutsch](README.de.md)
 
-Windows için Cyberpunk 2077'ye yönelik resmi olmayan bir topluluk mod yöneticisi. Sürüm 0.1.7 beta.
+Windows için Cyberpunk 2077'ye yönelik resmi olmayan bir topluluk mod yöneticisi. Sürüm 0.1.8 beta.
 
 CD PROJEKT RED, Nexus Mods veya NightCoop ekibi tarafından yapılmadı ve onlarla bağlantılı değildir.
 
@@ -32,6 +32,7 @@ CD PROJEKT RED, Nexus Mods veya NightCoop ekibi tarafından yapılmadı ve onlar
 - Aynı Nexus sayfasındaki ayrı dosyalar ayrı kalıyor, modlar yeniden adlandırılabiliyor ve Klasörde göster düğmesi eklendi.
 - Program dosyası (.exe) içeren modlar onayından sonra kurulabiliyor, İndirmeler sayfası yenilendi ve güncelleme uyarıları daha doğru.
 - Night City, Crimson, Arctic, Rose ve Matrix temaları artık kaydediliyor, otomatik çeviri de daha az engellensin diye istekleri daha yavaş gönderiyor. Link ile paylaşım da tünel açılmazsa tekrar deniyor. Sıra dışı dosya adlı modlar artık iniyor ve dosyaya özel gereksinimler listeleniyor.
+- 12 saatlik kodla mod profili paylaşımı yeniden çalışıyor.
 
 ## Kurulum
 

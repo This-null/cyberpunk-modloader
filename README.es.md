@@ -2,7 +2,7 @@
 
 [English](README.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md) | [Español](README.es.md) | [Português (BR)](README.pt-BR.md) | [Français](README.fr.md) | [Polski](README.pl.md) | [Deutsch](README.de.md)
 
-Un gestor de mods no oficial, hecho por la comunidad, para Cyberpunk 2077 en Windows. Versión 0.1.7 beta.
+Un gestor de mods no oficial, hecho por la comunidad, para Cyberpunk 2077 en Windows. Versión 0.1.8 beta.
 
 No lo hacen ni está afiliado a CD PROJEKT RED, Nexus Mods ni al equipo de NightCoop.
 
@@ -32,6 +32,7 @@ No lo hacen ni está afiliado a CD PROJEKT RED, Nexus Mods ni al equipo de Night
 - Los archivos separados de una página de Nexus quedan aparte, los mods se pueden renombrar y hay un botón Mostrar en la carpeta.
 - Los mods con un archivo de programa (.exe) se instalan tras tu aprobación, la página de Descargas tiene nuevo aspecto y los avisos de actualización son más precisos.
 - Los temas Night City, Crimson, Arctic, Rose y Matrix ahora se guardan, y la traducción automática envía las peticiones más despacio para que la bloqueen menos. Compartir por enlace también reintenta si el túnel no se abre. Los mods con nombres de archivo raros ya se descargan y se muestran los requisitos de cada archivo.
+- Vuelve a funcionar compartir un perfil de mods con un código de 12 horas.
 
 ## Instalación
 

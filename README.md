@@ -2,7 +2,7 @@
 
 [English](README.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md) | [Español](README.es.md) | [Português (BR)](README.pt-BR.md) | [Français](README.fr.md) | [Polski](README.pl.md) | [Deutsch](README.de.md)
 
-An unofficial community mod manager for Cyberpunk 2077 on Windows. Version 0.1.7 beta.
+An unofficial community mod manager for Cyberpunk 2077 on Windows. Version 0.1.8 beta.
 
 It is not made by or affiliated with CD PROJEKT RED, Nexus Mods or the NightCoop team.
 
@@ -32,6 +32,7 @@ It is not made by or affiliated with CD PROJEKT RED, Nexus Mods or the NightCoop
 - Separate files from one Nexus page stay apart, mods can be renamed, and a Show in folder button was added.
 - Mods with a program file (.exe) can be installed after you approve them, the Downloads page has a new look, and update notices are more accurate.
 - The Night City, Crimson, Arctic, Rose and Matrix themes are now saved, and automatic translation sends its requests more slowly so it gets blocked less often. Share as link also retries when its tunnel does not start. Mods with unusual file names now download, and requirements set on a single file are listed.
+- Sharing a mod profile with a 12 hour code works again.
 
 ## Install
 
