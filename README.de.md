@@ -2,7 +2,7 @@
 
 [English](README.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md) | [Español](README.es.md) | [Português (BR)](README.pt-BR.md) | [Français](README.fr.md) | [Polski](README.pl.md) | [Deutsch](README.de.md)
 
-Ein inoffizieller Mod-Manager aus der Community für Cyberpunk 2077 unter Windows. Version 0.1.8 Beta.
+Ein inoffizieller Mod-Manager aus der Community für Cyberpunk 2077 unter Windows. Version 0.1.9 Beta.
 
 Er stammt nicht von CD PROJEKT RED, Nexus Mods oder dem NightCoop-Team und ist nicht mit ihnen verbunden.
 
@@ -33,6 +33,7 @@ Er stammt nicht von CD PROJEKT RED, Nexus Mods oder dem NightCoop-Team und ist n
 - Mods mit einer Programmdatei (.exe) lassen sich nach deiner Erlaubnis installieren, die Download-Seite ist neu gestaltet und Update-Hinweise sind genauer.
 - Die Themes Night City, Crimson, Arctic, Rose und Matrix werden jetzt gespeichert, und die automatische Übersetzung sendet langsamer, damit sie seltener blockiert wird. Teilen per Link versucht es auch erneut, wenn der Tunnel nicht startet. Mods mit ungewöhnlichen Dateinamen laden jetzt, und Voraussetzungen einzelner Dateien werden angezeigt.
 - Das Teilen eines Mod-Profils mit einem 12-Stunden-Code funktioniert wieder.
+- Beim Profilwechsel friert das Fenster nicht mehr ein, der Fortschritt wird angezeigt.
 
 ## Installation
 

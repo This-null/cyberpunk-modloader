@@ -2,7 +2,7 @@
 
 [English](README.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md) | [Español](README.es.md) | [Português (BR)](README.pt-BR.md) | [Français](README.fr.md) | [Polski](README.pl.md) | [Deutsch](README.de.md)
 
-Nieoficjalny menedżer modów społeczności do Cyberpunk 2077 na Windows. Wersja 0.1.8 beta.
+Nieoficjalny menedżer modów społeczności do Cyberpunk 2077 na Windows. Wersja 0.1.9 beta.
 
 Nie jest tworzony przez CD PROJEKT RED, Nexus Mods ani zespół NightCoop i nie jest z nimi powiązany.
 
@@ -33,6 +33,7 @@ Nie jest tworzony przez CD PROJEKT RED, Nexus Mods ani zespół NightCoop i nie 
 - Mody z plikiem programu (.exe) instalują się po twojej zgodzie, strona Pobrane ma nowy wygląd, a powiadomienia o aktualizacjach są dokładniejsze.
 - Motywy Night City, Crimson, Arctic, Rose i Matrix są teraz zapisywane, a automatyczne tłumaczenie wysyła zapytania wolniej, żeby rzadziej je blokowano. Udostępnianie linkiem też ponawia próbę, gdy tunel się nie otworzy. Mody o nietypowych nazwach plików już się pobierają, a wymagania pojedynczych plików są widoczne.
 - Udostępnianie profilu modów za pomocą kodu ważnego 12 godzin znów działa.
+- Zmiana profilu nie zawiesza już okna i pokazuje postęp.
 
 ## Instalacja
 
